@@ -3,14 +3,14 @@
 The Pithead Safety and Acceptance Protocol (PP-SPEC-080)
 Copyright (c) 2026 Craig Thomas Ellrod
 
-Author: Craig Ellrod.
+Author: Craig Thomas Ellrod.
 Published as part of Proof Protocol.
 
 ## Attribution requirement
 
 Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute:
 
-> Craig Ellrod and Proof Protocol
+> Craig Thomas Ellrod and Proof Protocol
 
 This applies to standards bodies, working groups, consortia, insurers, regulators, open source projects, and commercial implementations, including any work that renames, absorbs, or re-tiers the concepts defined here.
 

@@ -4,9 +4,9 @@
 
 > **Ownership and Attribution Notice**
 >
-> The Pithead Safety and Acceptance Protocol (PP-SPEC-080) is authored by **Craig Ellrod** (Craig Thomas Ellrod and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
+> The Pithead Safety and Acceptance Protocol (PP-SPEC-080) is authored by **Craig Thomas Ellrod** and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
 >
-> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
+> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
 > Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
@@ -71,10 +71,10 @@ Proof of Control and Proof of Efficacy are different claims. Proof of Control es
 
 ## Status
 
-Draft, version 0.1.1, 2026-10-13. Maintained by Craig Thomas Ellrod. as part of Proof Protocol. Builds on PP-SPEC-079 v0.1.1, PP-SPEC-077 v0.7.2, PP-SPEC-078 v0.2.1, PP-SPEC-004.
+Draft, version 0.1.1, 2026-10-13. Maintained by Craig Thomas Ellrod as part of Proof Protocol. Builds on PP-SPEC-079 v0.1.1, PP-SPEC-077 v0.7.2, PP-SPEC-078 v0.2.1, PP-SPEC-004.
 
 Archived on Zenodo: v0.1.1, DOI [10.5281/zenodo.23348072](https://doi.org/10.5281/zenodo.23348072). All versions: [10.5281/zenodo.23325777](https://doi.org/10.5281/zenodo.23325777).
 
 ## Citation
 
-Ellrod, C. (2026). The Pithead Safety and Acceptance Protocol (PP-SPEC-080), v0.1.1. Proof Protocol, Craig Thomas Ellrod. https://doi.org/10.5281/zenodo.23348072
+Ellrod, C. (2026). The Pithead Safety and Acceptance Protocol (PP-SPEC-080), v0.1.1. Proof Protocol, Craig Thomas Ellrod https://doi.org/10.5281/zenodo.23348072
