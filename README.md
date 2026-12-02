@@ -75,7 +75,7 @@ Proof of Control and Proof of Efficacy are different claims. Proof of Control es
 
 ## Status
 
-Draft, version 0.1.2, 2026-10-23. Maintained by Craig Thomas Ellrod as part of Proof Protocol. Builds on PP-SPEC-079 v0.1.4, PP-SPEC-077 v0.8.2, PP-SPEC-078 v0.2.4, PP-SPEC-081 v0.1.0, PP-SPEC-004.
+Draft, version 0.1.3, 2026-12-02. Maintained by Craig Thomas Ellrod as part of Proof Protocol. Builds on PP-SPEC-079 v0.1.5, PP-SPEC-077 v0.8.2, PP-SPEC-078 v0.2.4, PP-SPEC-081 v0.1.0, PP-SPEC-004.
 
 Archived on Zenodo: v0.1.2, DOI [10.5281/zenodo.23607734](https://doi.org/10.5281/zenodo.23607734). All versions: [10.5281/zenodo.23325777](https://doi.org/10.5281/zenodo.23325777).
 

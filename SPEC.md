@@ -17,11 +17,11 @@
 | Field | Value |
 |---|---|
 | Spec ID | PP-SPEC-080 |
-| Version | 0.1.2 (Draft) |
-| Date | 2026-10-23 |
+| Version | 0.1.3 (Draft) |
+| Date | 2026-12-02 |
 | Status | Draft for public record |
 | Maintainer | Craig Thomas Ellrod (Proof Protocol) |
-| Builds on | PP-SPEC-079 v0.1.4 (Coal Mine Protocol), PP-SPEC-077 v0.8.2 (Dead Canary), PP-SPEC-078 v0.2.4 (Jailed Canary), PP-SPEC-081 v0.1.0 (Reproof), PP-SPEC-004 (ProofRegister API) |
+| Builds on | PP-SPEC-079 v0.1.5 (Coal Mine Protocol), PP-SPEC-077 v0.8.2 (Dead Canary), PP-SPEC-078 v0.2.4 (Jailed Canary), PP-SPEC-081 v0.1.0 (Reproof), PP-SPEC-004 (ProofRegister API) |
 
 ---
 
@@ -130,7 +130,7 @@ Terms defined in PP-SPEC-077 Section 2, PP-SPEC-078 Section 2, and PP-SPEC-079 S
 | `disclosure` | Accepted Disclosure Levels; whether `holder_only` records are accepted with a Delegation (077 21.10) to the Consumer | yes |
 | `registries` | Registries the Consumer recognizes, by identifier, or `any_cross_anchored` | yes |
 | `self_provided` | Whether Self-Provided Engagements (079 4.4) are accepted, and if so with what additional separation requirement | yes |
-| `funding_tiers` | Accepted PP-SPEC-025 funding tiers | yes |
+| `funding_tiers` | Accepted funding tiers (079 6.6) | yes |
 | `authorship_disclosure` | Whether the record's components and report must carry an Authorship Disclosure (077 21.15), and whether review and acceptance must be by a named human. MUST NOT set a threshold on the AI share of expression | yes |
 | `drift` | Whether `fragmented` Series are accepted; maximum Corpus Fingerprint age in days; whether rates across segments are accepted (default no); drift types that, if undeclared in the record, cause rejection | yes |
 | `extensions_accepted` | `x-` identifiers the Consumer will accept in records, or none | no |
@@ -241,3 +241,4 @@ Craig Thomas Ellrod, as maintainer of Proof Protocol, is responsible for the edi
 | 0.1.0 | 2026-10-12 | Initial draft. Titled the Pithead Safety and Acceptance Protocol; adoption safety for risk-bearing organizations stated in the Introduction. Shared family problem statement; Introduction opens from the reader's problem. 3.6 and `authorship_disclosure` field (077 21.15). Profiles and Results usable by machines and humans with the same result (3.5, 6.5, 077 21.14). Acceptance Profile record, principles (constrains the record never the control; adds never relaxes; published before applied; deterministic evaluation by machine or human), publication and versioning, Acceptance Evaluation and Result, Profile Registry, worked cyber insurance underwriting profile, IP-A1 to IP-A3. Builds on PP-SPEC-079 v0.1.1. |
 | 0.1.1 | 2026-10-13 | Section 13 limited to editorial responsibility: conformance is determined from the records against the normative text, not decided by the maintainer. |
 | 0.1.2 | 2026-10-23 | PP-SPEC-081 Reproof added to 2.1. 4.1 and 4.5 `reproof` field, required (`none` must be stated). 6.2 reproof evaluated before thresholds. Seed insurance profile 2.0 requires reproven, instance scope; 1.0 superseded. Schema updated. Licensed under Proof Protocol License 1.1: text CC BY 4.0 from this version; earlier versions remain Apache-2.0. |
+| 0.1.3 | 2026-12-02 | `funding_tiers` refers to the funding tiers defined in PP-SPEC-079 6.6. Builds on PP-SPEC-079 v0.1.5. |

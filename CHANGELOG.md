@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-02)
+- `funding_tiers` refers to the funding tiers defined in PP-SPEC-079 6.6.
+- Builds on PP-SPEC-079 v0.1.5.
+
 ## 0.1.2 (2026-10-23)
 - 2.1: PP-SPEC-081 Reproof row.
 - 4.1, 4.5: required `reproof` field; a Repeat Run never satisfies it; `none` must be stated explicitly.
