@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 (maintainer)
+- Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
+
 ## 0.1.3 (2026-12-02)
 - `funding_tiers` refers to the funding tiers defined in PP-SPEC-079 6.6.
 - Builds on PP-SPEC-079 v0.1.5.
